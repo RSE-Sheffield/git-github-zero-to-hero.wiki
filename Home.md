@@ -1,0 +1,20 @@
+Welcome to the git-github-zero-to-hero wiki!
+
+## Instructor Tips
+
+Instructor screen 
+- **Small screen** teaching, share screen with chrome window and gtikraken. 
+- **Large screen** Blackboard collaborate, ensuring I can see emoji status updates, on one window and course materials on another.
+
+
+- **Command Palette:** When creating new files, ensure you leave the path up long enough. Request feedback.
+- **Before beginning working on issue, ensure all team members have found their issue and are looking at it.
+- Issue with accepting (finding) GitHub invitations: https://github.community/t/where-do-i-see-all-incoming-invitations-collaborator/661/4. **Solution:** You can also see the invite if you know which repo you were invited to:
+https://github.com/username/reponame/invitations 
+
+- Issues with GitKraken on UBUNTU:
+installation issue: Solution add note to setup instructions about testing UBUNTU especially and getting in touch if they have issues before course.
+Appearance issue
+
+
+

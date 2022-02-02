@@ -17,4 +17,8 @@ installation issue: Solution add note to setup instructions about testing UBUNTU
 Appearance issue
 
 
+## Blackboard Tips
+- When asking for yes/no responses on recording the session, use a poll to more easily see who a response is needed from.
+- Use emoji responses (or chat) for assessing whether participants are following. Use raised hands for critical problems that might need assistance.
+
 

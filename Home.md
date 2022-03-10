@@ -36,9 +36,10 @@ Appearance issue (_not sure what this is?_)
 ### 01. Getting started with git and GitHub
 * Before this section, and before the break,  check that everyone is set up and has their SSH key (or whatever) authentication set up.
 
-
 ### 02. Websites with GitHub Pages
-
+* Explain why markdown is useful outside of GitHub pages?
+* Explain GitHub pages source location, why you would choose `/ (root)` vs `docs/` for instance.
+* Sometimes it can be slow to build everyone's webpages - just allow time here.
 
 ### 03. Cloning and Collaborating with GitKraken Client
 

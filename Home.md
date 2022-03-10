@@ -48,6 +48,9 @@ Appearance issue (_not sure what this is?_)
 
 
 ## FAQs
+* > What's the command palette shortcut?
+  * `Ctrl + p` or `cmd + p`
+
 * > I got this error: "Push main: Push failed on refs/heads/main: push declined due to email privacy restrictions"
   * Quick fix: go to: <https://github.com/settings/emails> to open your account's email settings, uncheck `Block command line pushes that expose my email`
   * Long-term fix: (via https://stackoverflow.com/questions/43378060/meaning-of-the-github-message-push-declined-due-to-email-privacy-restrictions)

@@ -50,4 +50,9 @@ Appearance issue (_not sure what this is?_)
 ## FAQs
 * > I got this error: "Push main: Push failed on refs/heads/main: push declined due to email privacy restrictions"
   * Quick fix: go to: <https://github.com/settings/emails> to open your account's email settings, uncheck `Block command line pushes that expose my email`
-  * Long-term fix: https://stackoverflow.com/questions/43378060/meaning-of-the-github-message-push-declined-due-to-email-privacy-restrictions
+  * Long-term fix: (via https://stackoverflow.com/questions/43378060/meaning-of-the-github-message-push-declined-due-to-email-privacy-restrictions)
+    * Under <https://github.com/settings/emails>, if `Keep my email address private` is checked, get the `{ID}+{username}@users.noreply.github.com`
+    * Open a GitKraken CLI window
+    * Type `git config --global user.email {ID}+{username}@users.noreply.github.com` with `ID` and `username` replace with your values from above, and hit Enter
+    * Type `git commit --amend --reset-author` and hit Enter to amend the author of the previous commit
+    * Now push the amended commit, either with `git push` from the CLI, or pushing using GitKraken Client.

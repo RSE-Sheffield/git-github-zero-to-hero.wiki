@@ -34,6 +34,7 @@ Appearance issue (_not sure what this is?_)
 * Might be worth noting that "repositories" are a git concept, as well as the way that they are presented on GitHub.
 
 ### 01. Getting started with git and GitHub
+* Before this section, and before the break,  check that everyone is set up and has their SSH key (or whatever) authentication set up.
 
 
 ### 02. Websites with GitHub Pages
@@ -45,3 +46,8 @@ Appearance issue (_not sure what this is?_)
 ### 04. Advanced Collaboration with GitHub
 
 
+
+## FAQs
+* > I got this error: "Push main: Push failed on refs/heads/main: push declined due to email privacy restrictions"
+  * Quick fix: go to: <https://github.com/settings/emails> to open your account's email settings, uncheck `Block command line pushes that expose my email`
+  * Long-term fix: https://stackoverflow.com/questions/43378060/meaning-of-the-github-message-push-declined-due-to-email-privacy-restrictions

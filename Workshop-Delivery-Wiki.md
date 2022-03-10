@@ -45,7 +45,7 @@ Appearance issue (_not sure what this is?_)
 
 
 ### 04. Advanced Collaboration with GitHub
-
+* When the team members start work on their issues, whilst only one can be demonstrated at a time, remind everyone to follow their particular set of instructions in _their_ issue.
 
 
 ## FAQs

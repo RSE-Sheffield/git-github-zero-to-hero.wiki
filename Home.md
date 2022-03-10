@@ -3,7 +3,7 @@ This wiki is used for capturing notes and tips for the delivery of this course.
 
 # Instructor Tips
 
-# Technical
+## Technical :computer: 
 ### Screen layout
 - **Small screen** teaching, share screen with chrome window and gtikraken. 
 - **Large screen** Blackboard collaborate, ensuring I can see emoji status updates, on one window and course materials on another.
@@ -17,12 +17,31 @@ https://github.com/username/reponame/invitations
 
 - Issues with GitKraken on _UBUNTU_:
 installation issue: Solution add note to setup instructions about testing UBUNTU especially and getting in touch if they have issues before course.
-Appearance issue
+Appearance issue (_not sure what this is?_)
 
 
 ### Blackboard
 - As a moderator/instructor, join the session through <https://vle.shef.ac.uk/> > Organisations > Research Software Engineering > find the day's session and join.
 - When asking for yes/no responses on recording the session, use a poll to more easily see who a response is needed from.
 - Use emoji responses (or chat) for assessing whether participants are following. Use raised hands for critical problems that might need assistance.
+
+## Delivery Notes :teacher: 
+### 00. Introduction to Version Control
+* stress that `git` is a piece of software on your computer; `GitHub` is a website/platform
+* Stop for questions periodically - after git & GitHub, before GitKraken client
+* Licenses
+  * Code and other types of content (e.g. photos) have different sorts of license (e.g. CC-BY)
+* Might be worth noting that "repositories" are a git concept, as well as the way that they are presented on GitHub.
+
+### 01. Getting started with git and GitHub
+
+
+### 02. Websites with GitHub Pages
+
+
+### 03. Cloning and Collaborating with GitKraken Client
+
+
+### 04. Advanced Collaboration with GitHub
 
 

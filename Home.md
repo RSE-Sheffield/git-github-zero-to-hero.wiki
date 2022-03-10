@@ -60,3 +60,7 @@ Appearance issue (_not sure what this is?_)
     * Type `git config --global user.email {ID}+{username}@users.noreply.github.com` with `{ID}` and `{username}` replace with your values from above, and hit Enter
     * Type `git commit --amend --reset-author` and hit Enter to amend the author of the previous commit
     * Now push the amended commit, either with `git push` from the CLI, or pushing using GitKraken Client.
+
+* How to I get GitKraken/GitHub **pro** account?
+  * [Apply for GitHub pro for education/research?](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/use-github-in-your-classroom-and-research/apply-for-an-educator-or-researcher-discount)
+  * Note that this also means that you get GitKraken pro too :sunglasses: 

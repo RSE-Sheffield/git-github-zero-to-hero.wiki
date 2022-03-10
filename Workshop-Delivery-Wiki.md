@@ -20,7 +20,7 @@ installation issue: Solution add note to setup instructions about testing UBUNTU
 Appearance issue (_not sure what this is?_)
 
 
-### Blackboard
+### Blackboard Collaborate
 - As a moderator/instructor, join the session through <https://vle.shef.ac.uk/> > Organisations > Research Software Engineering > find the day's session and join.
 - When asking for yes/no responses on recording the session, use a poll to more easily see who a response is needed from.
 - Use emoji responses (or chat) for assessing whether participants are following. Use raised hands for critical problems that might need assistance.

@@ -45,6 +45,7 @@ Appearance issue (_not sure what this is?_)
 
 
 ### 04. Advanced Collaboration with GitHub
+* Make sure that everyone is actually going to be present until the end of the session, if people need to leave, that's fine, they can watch.
 * When the team members start work on their issues, whilst only one can be demonstrated at a time, remind everyone to follow their particular set of instructions in _their_ issue.
 
 

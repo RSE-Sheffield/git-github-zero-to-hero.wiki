@@ -28,3 +28,6 @@ This is likely due to the `md` filename being passed directly to the `html' file
 
 ## 4. Advanced Collaboration through Github
 
+### If a trainee clones the wrong `python_calculator` repo, they should delete the cloned repo and start again
+
+You can't change the url for origin as the repos will have divergent histories (different init commit hashes)

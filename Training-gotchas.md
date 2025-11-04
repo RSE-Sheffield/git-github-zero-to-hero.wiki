@@ -32,4 +32,4 @@ Nothing yet
 
 ### If a trainee clones the wrong `python_calculator` repo, they should delete the cloned repo and start again
 
-You can't change the url for origin as the repos will have divergent histories (different init commit hashes)
+You can't change the url for origin as repos generated from templates will have divergent histories (different init commit hashes)

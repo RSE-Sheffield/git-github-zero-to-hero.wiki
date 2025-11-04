@@ -11,9 +11,10 @@ Nothing yet
 
 ## 1. Getting Started With Git and Github
 
-### Unix based OSes don't mind ":" in filenames, Windows doesn't
+### Unix based OSes don't mind certain characters (e.g. ":") in filenames, Windows really does
 
-Files in a remote repo with ":" in the filename will cause Windows to throw an error message when pulling from the remote repo.
+Files in a remote repo with these characters in the filename will cause Windows to throw an error message when pulling from the remote repo.  
+These will need to be changed on the remote to fix this.  
 
 ## 2. Websites With Github Pages
 

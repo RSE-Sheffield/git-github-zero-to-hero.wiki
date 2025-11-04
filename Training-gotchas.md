@@ -7,12 +7,13 @@ Inspired by the [Immich cursed knowledge page](https://immich.app/cursed-knowled
 
 ## 0. Intro to Version Control
 
-
+Nothing yet
 
 ## 1. Getting Started With Git and Github
 
-### 
+### Unix based OSes don't mind ":" in filenames, Windows doesn't
 
+Files in a remote repo with ":" in the filename will cause Windows to throw an error message when pulling from the remote repo.
 
 ## 2. Websites With Github Pages
 
@@ -24,7 +25,7 @@ This is likely due to the `md` filename being passed directly to the `html' file
 
 ## 3. Cloning and Collaborating
 
-
+Nothing yet
 
 ## 4. Advanced Collaboration through Github
 

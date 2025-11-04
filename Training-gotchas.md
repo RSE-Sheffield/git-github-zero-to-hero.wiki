@@ -11,13 +11,16 @@ Inspired by the [Immich cursed knowledge page](https://immich.app/cursed-knowled
 
 ## 1. Getting Started With Git and Github
 
+### 
 
 
 ## 2. Websites With Github Pages
 
-### `index.md` need to be all lower case
+### `index.md` needs to be all lowercase
 
-Add description
+Putting a capital letter in `index.md` results in a "404: Page not found" error.  
+This is likely due to the `md` filename being passed directly to the `html' file, and browsers will look for `index.html` as the default entry-point for a website.
+
 
 ## 3. Cloning and Collaborating
 
